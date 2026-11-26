@@ -7,8 +7,6 @@ import {
   MapPin,
   Copy,
   Check,
-  Layers,
-  Terminal,
 } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import { useTheme } from '../context/ThemeContext';
