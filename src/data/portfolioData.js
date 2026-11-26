@@ -11,7 +11,7 @@ export const portfolioData = {
     company: "Softcruise Technologies",
     subRole: "Real-Time Maps • Fleet Telemetry • High-Priority FCM • MMKV Data Architecture",
     tagline: "Dedicated to building high-reliability cross-platform mobility systems: real-time GPS maps, three-sided fleet dispatch, background FCM notification pipelines, and low-latency data caching.",
-    bio: "Lead React Native Mobile Engineer at Softcruise Technologies with 3.5+ years of production experience building, maintaining, and scaling cross-platform Android & iOS applications. Specialized in real-time Google Maps telemetry, background location streaming, three-sided mobility platforms (Rider, Driver, Kiosk), high-priority Firebase Cloud Messaging (FCM), and low-latency local data handling with MMKV and SQLite. Shipped 6–7 distinct production applications each on Google Play and Apple App Store with 100+ continuous releases across React Native 0.70 to 0.8x.",
+    bio: "Lead React Native Mobile Engineer at Softcruise Technologies with 3.5+ years of production experience building, maintaining, and scaling cross-platform Android & iOS applications. Specialized in real-time Google Maps telemetry, background location streaming, three-sided mobility platforms (Rider, Driver, Kiosk), high-priority Firebase Cloud Messaging (FCM), and low-latency local data handling with MMKV and SQLite. Shipped 6–7 distinct production applications each on Google Play and Apple App Store with 200+ continuous releases across React Native 0.70 to 0.8x.",
     email: "abhipal85350@gmail.com",
     phone: "+91-9870962636",
     location: "Agra, India (Open to Remote / Relocation)",
@@ -26,7 +26,7 @@ export const portfolioData = {
   stats: [
     { label: "Production Experience", value: "3.5+ Yrs", detail: "Continuous career progression" },
     { label: "Apps Published", value: "6–7 Each", detail: "Google Play & Apple App Store" },
-    { label: "Production Updates", value: "120+ Releases", detail: "Component & feature scaling" },
+    { label: "Production Updates", value: "200+ Releases", detail: "Component & feature scaling" },
     { label: "Framework Upgrades", value: "RN 0.70 ➔ 0.8x", detail: "Gradle, Xcode & Hermes" },
   ],
 
