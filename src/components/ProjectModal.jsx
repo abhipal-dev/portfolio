@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   X,
   ExternalLink,
@@ -17,6 +17,20 @@ export default function ProjectModal({ project, onClose, displayTitle }) {
   const [copiedKey, setCopiedKey] = useState(null);
   const [showCredentials, setShowCredentials] = useState(false);
 
+  useEffect(() => {
+    if (!project) return undefined;
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') onClose();
+    };
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    window.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [project, onClose]);
+
   if (!project) return null;
 
   const handleCopy = (text, key) => {
@@ -33,6 +47,8 @@ export default function ProjectModal({ project, onClose, displayTitle }) {
       onClick={onClose}
     >
       <div
+        role="dialog"
+        aria-modal="true"
         className="relative w-full max-w-3xl bg-[#090b10] border border-zinc-700/80 rounded p-6 sm:p-8 shadow-2xl text-zinc-100 max-h-[90vh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}
       >
