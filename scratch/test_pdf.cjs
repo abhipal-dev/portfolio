@@ -8,7 +8,7 @@ async function check(fontSize, marginMm, sectionGap) {
   let html = fs.readFileSync('public/resume.html', 'utf8');
   html = html.replace(/font-size:\s*9\.3pt/g, `font-size: ${fontSize}pt`);
   html = html.replace(/margin:\s*10mm 14mm 10mm 14mm/g, `margin: ${marginMm}mm 14mm ${marginMm}mm 14mm`);
-  html = html.replace(/\.section\s*\{\s*margin-bottom:\s*[\d\.]+px;/g, `.section { margin-bottom: ${sectionGap}px;`);
+  html = html.replace(/\.section\s*\{\s*margin-bottom:\s*[\d.]+px;/g, `.section { margin-bottom: ${sectionGap}px;`);
   fs.writeFileSync('public/temp.html', html);
   
   const cmd = `"${edgePath}" --headless=new --disable-gpu --no-pdf-header-footer "--print-to-pdf=D:\\Abhishek\\public\\temp.pdf" "file:///D:/Abhishek/public/temp.html"`;
