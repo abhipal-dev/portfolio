@@ -9,7 +9,7 @@ import {
   Check,
 } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
-import { useTheme } from '../context/ThemeContext';
+import { useTheme } from '../context/useTheme';
 
 export default function Hero() {
   const { currentTheme } = useTheme();

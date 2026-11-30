@@ -8,7 +8,7 @@ import {
 } from 'lucide-react';
 import { LinkedinIcon, GithubIcon } from './SocialIcons';
 import { portfolioData } from '../data/portfolioData';
-import { useTheme } from '../context/ThemeContext';
+import { useTheme } from '../context/useTheme';
 
 export default function Contact() {
   const { currentTheme } = useTheme();

@@ -10,7 +10,7 @@ import {
   Box,
 } from 'lucide-react';
 import { GithubIcon } from './SocialIcons';
-import { useTheme } from '../context/ThemeContext';
+import { useTheme } from '../context/useTheme';
 
 export default function ProjectModal({ project, onClose, displayTitle }) {
   const { currentTheme } = useTheme();

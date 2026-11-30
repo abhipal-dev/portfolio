@@ -11,7 +11,7 @@ import {
   ExternalLink,
 } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
-import { useTheme } from '../context/ThemeContext';
+import { useTheme } from '../context/useTheme';
 
 export default function ProvenanceLedger() {
   const { currentTheme } = useTheme();
