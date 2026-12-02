@@ -89,7 +89,7 @@ export const portfolioData = {
       clientBadge: "Commercial Production • Softcruise Technologies",
       isCommercial: true,
       tagline: "Rider App, Driver App, and Walk-up Kiosk Terminal synchronized with central Web Dispatch.",
-      period: "Mar 2026 – Present",
+      period: "Mar 2024 – Present",
       role: "Lead React Native Mobile Engineer",
       outcome: "Stabilized 60 FPS camera tracking without UI thread stalls and achieved <0.1% dispatch alert miss rate across killed app states.",
       description:
